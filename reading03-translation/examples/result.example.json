@@ -1,0 +1,113 @@
+{
+  "case_id": "example-case-translation-001",
+  "status": "success",
+  "case_status": "complete",
+  "extraction": {
+    "status": "ok",
+    "method": "pymupdf",
+    "pages": 2,
+    "document_structure": {
+      "title": "Mechanistic Modeling of Cellular Transport",
+      "authors": ["John A. Smith", "Li Wei"],
+      "abstract_present": true,
+      "sections": [
+        {"name": "Abstract", "page": 1},
+        {"name": "Introduction", "page": 1},
+        {"name": "Methods", "page": 1},
+        {"name": "Results and Discussion", "page": 2},
+        {"name": "References", "page": 2}
+      ],
+      "figure_captions": ["Fig. 2 | p2"],
+      "tables": ["Table 1 | p2"],
+      "formulas": ["eq-P001-09 | p1"],
+      "references": [{"n": 1, "page": 2}]
+    }
+  },
+  "input": {
+    "files": [{"name": "paper.example.txt", "path": "examples/paper.example.txt"}],
+    "task_summary": "把示意科研短文译为简体中文，术语一致、段落完整、可核验。",
+    "languages": {"source": "en", "target": "zh-CN"}
+  },
+  "metadata": {
+    "title": "Mechanistic Modeling of Cellular Transport",
+    "authors": ["John A. Smith", "Li Wei"],
+    "venue": "",
+    "doi": "",
+    "abstract_en": "Cellular transport is not a fully understood process. ...",
+    "abstract_zh": "细胞转运并非已被完全理解的过程。……"
+  },
+  "glossary": [
+    {"term": "convolutional neural network", "type": "multiword", "abbrev": "CNN",
+     "zh": "卷积神经网络", "definition": "convolutional neural network", "domain": "ML",
+     "frequency": 2, "sources": ["P001-03", "P001-09"], "in_title": false,
+     "confidence": "high", "variants": ["CNN"], "notes": "缩写定义式"},
+    {"term": "accuracy", "type": "keyword", "abbrev": null, "zh": "准确率",
+     "domain": "", "frequency": 2, "sources": ["P001-03", "P001-09"],
+     "in_title": false, "confidence": "medium", "variants": [], "notes": "内置种子词表"}
+  ],
+  "paragraphs": [
+    {
+      "id": "P001-03", "page": 1, "section": "Abstract", "kind": "body",
+      "source_en": "Cellular transport is not a fully understood process. Here we propose a convolutional neural network (CNN) model that predicts transport rates with an accuracy of 95.2% and a mean error below 0.05 mg/L.",
+      "translation_zh": "细胞转运并非已被完全理解的过程。本文提出一种卷积神经网络（convolutional neural network, CNN）模型，以 95.2% 的准确率预测转运速率，平均误差低于 0.05 mg/L。",
+      "translation_status": "translated",
+      "sentence_pairs": [
+        {"en": "Cellular transport is not a fully understood process.", "zh": "细胞转运并非已被完全理解的过程。"},
+        {"en": "Here we propose a convolutional neural network (CNN) model that predicts transport rates with an accuracy of 95.2% and a mean error below 0.05 mg/L.", "zh": "本文提出一种卷积神经网络（convolutional neural network, CNN）模型，以 95.2% 的准确率预测转运速率，平均误差低于 0.05 mg/L。"}
+      ],
+      "evidence": {"page": 1, "quote": "Cellular transport is not a fully understood process."},
+      "notes": ["accuracy 按术语表译「准确率」"],
+      "uncertain": [],
+      "verification": {"status": "ok", "issues": []}
+    }
+  ],
+  "figures_tables": [
+    {"id": "Fig. 2", "type": "figure", "page": 2,
+     "caption_en": "Fig. 2. Predicted vs measured transport rates.", "caption_zh": "图 2. 预测转运速率与实测转运速率的比较。", "para_id": "P002-01", "referred_in": ["P001-03"]},
+    {"id": "Table 1", "type": "table", "page": 2,
+     "caption_en": "Table 1. Hyperparameters of the CNN model.", "caption_zh": "表 1. CNN 模型的超参数。", "para_id": "P002-02", "referred_in": ["P001-03"]}
+  ],
+  "formulas": [
+    {"id": "eq-P001-09", "page": 1, "text": "E = mc^2 (1)", "preserved_in": ["P001-08"], "status": "preserved"}
+  ],
+  "citations": {
+    "in_text": ["[1]"],
+    "bibliography": [{"n": 1, "entry": "Smith J, Wei L. Mechanistic modeling of cellular transport. J. Model. 2024;12(3):45-52.", "page": 2}],
+    "missing_numbers": []
+  },
+  "verification": {
+    "status": "pass",
+    "summary": {"pass": 2, "warn": 0, "fail": 0, "critical": 0, "major": 0, "minor": 0},
+    "checks": [
+      {"id": "V1_para_completeness", "result": "pass", "detail": "src=11 tr=11 missing=0 extra=0 order_ok=True", "issues": []},
+      {"id": "V2_numbers", "result": "pass", "detail": "数字缺失=0 数字多出=0", "issues": []}
+    ],
+    "issues": [],
+    "corrections": []
+  },
+  "uncertainty": {
+    "untranslated": [],
+    "ambiguous_terms": [],
+    "ocr_low_confidence": [],
+    "human_confirmation_items": [],
+    "material_gaps": []
+  },
+  "change_log": [
+    {"step": "extraction", "what": "提取原文结构", "why": "建立段落级对齐基础"},
+    {"step": "glossary", "what": "术语表定稿", "why": "全篇术语一致性"},
+    {"step": "translation", "what": "按段翻译", "why": "段落级双语对齐"},
+    {"step": "verification", "what": "机械校验", "why": "数字/公式/引用/术语可核验"}
+  ],
+  "errors": [],
+  "execution": {
+    "skill": "scientific-literature-translation",
+    "skill_version": "1.0.0",
+    "model_requests_used": 6,
+    "generated_at": "2026-11-29T00:00:00Z",
+    "files_produced": ["result.json", "bilingual_report.md", "correction_report.md"]
+  },
+  "source_mapping": [
+    {"id": "P001-03", "page": 1, "section": "Abstract", "quote": "Cellular transport is not a fully understood process."}
+  ],
+  "note": "本文件为示意输出（illustrative example），仅说明 result.json 接口结构，不冒充任何正式案例结果；正式结果由平台运行时以真实材料生成。"
+}

@@ -1,0 +1,17 @@
+Mechanistic Modeling of Cellular Transport
+John A. Smith, Li Wei
+
+Abstract
+Cellular transport is not a fully understood process. Here we propose a convolutional neural network (CNN) model that predicts transport rates with an accuracy of 95.2% and a mean error below 0.05 mg/L. Because existing models fail to capture nonlinear effects, our approach reduces the error by 12.5%. Although the model is simple, it achieves a latency of 3 ms per sample. Results are shown in Fig. 2 and Table 1 [1].
+
+1. Introduction
+Cellular transport plays a central role in drug delivery. However, current models cannot explain the observed 2.3-fold increase in permeability. If the membrane potential exceeds 40 mV, the channel opens; otherwise it remains closed. This suggests that voltage, rather than concentration alone, controls transport.
+
+2. Methods
+We measured the transport rate at 310 K and 101.3 kPa. The energy is given by E = mc^2 (1) where m is the mass. Samples were diluted to 1.5e-3 mol/L and analyzed by chromatography. The standard deviation was 0.02 (n=120), and the 95% confidence interval was 1.2-3.4.
+
+3. Results and Discussion
+The CNN model achieved 95.2% accuracy, consistent with our prediction. Therefore, the model leads to a 12.5% error reduction. Despite the small dataset, no overfitting was observed. These results indicate that transport is voltage-dependent, not concentration-dependent.
+
+References
+[1] Smith J, Wei L. Mechanistic modeling of cellular transport. J. Model. 2024;12(3):45-52.

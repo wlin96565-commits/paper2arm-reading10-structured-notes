@@ -1,0 +1,5 @@
+# Keep LF line endings in the repository (consumers are Linux agents).
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf

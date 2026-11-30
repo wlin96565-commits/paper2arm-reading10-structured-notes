@@ -1,0 +1,20 @@
+{
+  "name": "scientific-literature-translation",
+  "version": "1.0.0",
+  "kind": "skill",
+  "entrypoint": "SKILL.md",
+  "description": "科学文献翻译：术语表驱动的一致性翻译、段落级双语对齐、数字/单位/公式/引用机械校验与修正闭环，产出可核验的 result.json 与双语报告。",
+  "languages": ["en", "zh-CN"],
+  "runtime": {
+    "python": ">=3.8 (stdlib only)",
+    "optional": ["PyMuPDF", "pdfminer.six", "pdftotext CLI"],
+    "platform_tools": ["pdf-text-tool", "pdf-render-tool", "ocr-tool"]
+  },
+  "files": {
+    "scripts": ["common.py", "extract_pdf.py", "extract_terms.py", "verify_translation.py",
+                "build_result.py", "validate_result.py", "pipeline.py"],
+    "references": ["output-contract.md", "translation-guidelines.md", "terminology-policy.md",
+                   "verification-guidelines.md", "error-handling.md"]
+  },
+  "usage": "见 README.md 第 3 节完整调用步骤；自测：python3 tests/selftest.py"
+}
