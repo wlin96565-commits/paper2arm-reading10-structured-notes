@@ -1,0 +1,6 @@
+{
+  "_comment": "任务覆盖矩阵：task.md 每条要求 + output_contract 每个字段各记一条；status: met|partial|missing。met 必须给 answered_in+where；partial/missing 必须在 note 写缺口/原因。质检第 12 项核查。",
+  "requirements": [
+    {"requirement_id": "r1", "requirement": "", "answered_in": "", "where": "", "status": "met", "note": ""}
+  ]
+}

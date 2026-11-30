@@ -1,0 +1,16 @@
+{
+  "_comment": "章节笔记模板：每节一个文件（JSON 块），按原文章节顺序编号 sNN。",
+  "section_id": "s1",
+  "title": "<原文标题>",
+  "level": 1,
+  "pages": [1, 2],
+  "purpose": "",
+  "research_questions": [],
+  "arguments": [{"claim": "", "support": ["anchor…"]}],
+  "methods_and_conditions": [],
+  "findings": [],
+  "relations": {"follows": null, "leads_to": [], "note": ""},
+  "evidence": [{"anchor": "[file | pN | §title | locator]", "quote": "", "status": "reported"}],
+  "status": "complete|partial|skipped",
+  "notes": ""
+}

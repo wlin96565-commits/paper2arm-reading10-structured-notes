@@ -1,0 +1,14 @@
+{
+  "_comment": "知识点索引条目模板。type 取值：concept|abbreviation|parameter|variable|equation|model|dataset|quantitative_finding|assumption|method。",
+  "id": "k001",
+  "type": "parameter",
+  "term": "",
+  "aliases": [],
+  "definition": "",
+  "unit": "",
+  "condition": "",
+  "related": [],
+  "conflicts_with": [],
+  "evidence": [{"anchor": "[file | pN | §title | locator]", "quote": "", "status": "reported"}],
+  "status": "reported"
+}

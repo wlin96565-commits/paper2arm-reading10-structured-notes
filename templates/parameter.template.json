@@ -1,0 +1,12 @@
+{
+  "_comment": "参数提取条目模板：数值与单位照抄原文、不改精度；换算另起一行标 calculated。",
+  "name": "",
+  "value": "",
+  "unit": "",
+  "condition": "",
+  "related_variable": "",
+  "anchor": "[file | pN | §title | locator]",
+  "quote": "<原文引句，必须含该数值>",
+  "status": "reported|calculated|inferred|not_reported|uncertain",
+  "reason": "<not_reported/uncertain/calculated 时必填>"
+}

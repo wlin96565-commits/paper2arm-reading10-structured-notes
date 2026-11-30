@@ -1,0 +1,18 @@
+{
+  "note": "本文件为最小调用示例（illustrative example），不是正式测试案例；正式案例由平台在运行时提供。",
+  "case_id": "example-case-001",
+  "task": "阅读给定的科研论文 PDF，产出与原文结构对齐的结构化笔记：章节摘要、论文卡片、知识点索引；并核验文中报告的平均值是否可由其表 1 数据复算。",
+  "materials": ["/input/paper.pdf"],
+  "output_contract": {
+    "case_id": "string",
+    "status": "success|partial|unable_to_determine|failed",
+    "task_summary": "object",
+    "artifacts": "object",
+    "evidence_records": "array",
+    "quality": "object",
+    "uncertainty": "object",
+    "limits": "string",
+    "errors": "array"
+  },
+  "comment": "真实运行：按 SKILL.md 九步工作流执行；result.json 保留本契约全部字段并平铺到根级。"
+}

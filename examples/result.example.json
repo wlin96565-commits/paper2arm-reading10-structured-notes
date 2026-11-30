@@ -1,0 +1,29 @@
+{
+  "note": "本文件为示意输出（illustrative example only）。所有值、锚点与引句均为虚构示例，不冒充任何正式案例结果。真实运行时按 /input/case.json 的 output_contract 生成。",
+  "case_id": "example-case-001",
+  "status": "partial",
+  "task_summary": {
+    "task_type": "结构化笔记+参数核验（示例）",
+    "requirements": ["章节摘要", "论文卡片", "知识点索引", "平均值核验", "证据锚点"],
+    "coverage": "示例：全部完成（示意）"
+  },
+  "artifacts": {
+    "card": "/app/output/notes/card.json",
+    "sections_index": "/app/output/notes/sections_index.json",
+    "knowledge_index": "/app/output/notes/knowledge_index.json",
+    "verification_report": "/app/output/verification/verification_report.json",
+    "qc_report": "/app/output/quality/qc_report.json"
+  },
+  "evidence_records": [
+    {
+      "claim": "平均值为 42.0 a.u.（示例）",
+      "anchor": "[paper.pdf | p3 | §Methods | Table 1]",
+      "quote": "…the mean is 42.0…（示例引句）",
+      "status": "reported"
+    }
+  ],
+  "quality": {"qc_report": "/app/output/quality/qc_report.json", "passed": 10, "total": 10},
+  "uncertainty": {"unreported": [], "uncertain": [], "conflicts": [], "gaps": []},
+  "limits": "示例：无限制（示意）；真实运行中写明缺口。",
+  "errors": []
+}

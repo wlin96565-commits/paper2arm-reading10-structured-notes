@@ -1,0 +1,13 @@
+{
+  "_comment": "图对比模板。level 判定：exact=原始数据；numerical=论文报告值；approximate=目视重建；unable=信息不足。无原始数据绝不标 exact。",
+  "target_figure": "Fig. N",
+  "level": "numerical",
+  "data_source": {"kind": "raw_data_file|paper_table|paper_text|visual_estimate|none", "path": "", "anchor": ""},
+  "reproduced": "/app/output/figures/repro_figN.png",
+  "original_crop": "/app/output/figures/original_figN.png",
+  "comparison_image": "/app/output/figures/compare_figN.png",
+  "similarities": [],
+  "differences": [],
+  "possible_causes": [],
+  "reason_when_unable": ""
+}

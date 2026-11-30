@@ -1,0 +1,30 @@
+{
+  "_comment": "result.json 兜底骨架（output_contract 字段以输入为准并平铺到根级）。",
+  "case_id": "",
+  "status": "partial",
+  "task_summary": {"task_type": "", "requirements": [], "coverage": ""},
+  "main_result": {
+    "answer_summary": "<按任务语言写的主答案，每条关键论断带锚点>",
+    "by_requirement": [
+      {"requirement": "", "answer": "", "anchor": "[file | pN | §title | locator]", "status": "met"}
+    ]
+  },
+  "artifacts": {
+    "card": "/app/output/notes/card.json",
+    "sections_index": "/app/output/notes/sections_index.json",
+    "knowledge_index": "/app/output/notes/knowledge_index.json",
+    "verification_report": null,
+    "figure_comparison": null,
+    "qc_report": "/app/output/quality/qc_report.json"
+  },
+  "evidence_records": [
+    {"claim": "", "anchor": "[file | pN | §title | locator]", "quote": "", "status": "reported"}
+  ],
+  "requirement_coverage": [
+    {"requirement_id": "r1", "requirement": "", "answered_in": "", "where": "", "status": "met", "note": ""}
+  ],
+  "quality": {"qc_report": "/app/output/quality/qc_report.json", "passed": 0, "total": 12},
+  "uncertainty": {"unreported": [], "uncertain": [], "conflicts": [], "gaps": []},
+  "limits": "",
+  "errors": []
+}

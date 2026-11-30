@@ -1,0 +1,13 @@
+{
+  "_comment": "参数核验报告模板。expected=原论文报告值；computed=脚本计算值；缺输入必须列 missing_inputs，禁止编造数据。",
+  "topic": "",
+  "script": "/app/output/verification/verify_<topic>.py",
+  "expected": [{"param": "", "value": "", "unit": "", "anchor": "[file | pN | §title | locator]"}],
+  "computed": [{"param": "", "value": "", "unit": "", "how": "<公式/步骤>"}],
+  "match": "yes|no|partial",
+  "discrepancy": "",
+  "possible_cause": "",
+  "inputs": [{"anchor": "", "quote": ""}],
+  "missing_inputs": [],
+  "run": {"command": "", "exit_code": null, "stdout_file": "", "status": "ok|failed|not_run"}
+}

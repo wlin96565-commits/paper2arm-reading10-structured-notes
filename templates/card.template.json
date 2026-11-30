@@ -1,0 +1,62 @@
+{
+  "_comment": "论文卡片模板：17 个固定字段，跨论文可比较。每字段必含 value/status/evidence。not_reported 或 uncertain 时补 reason。",
+  "bibliographic": {
+    "value": {"title": "", "authors": [], "venue": "Not reported", "year": "Not reported", "doi": "Not reported", "pages": "Not reported", "language": ""},
+    "status": "reported",
+    "evidence": [{"anchor": "[paper.pdf | p1 | §title | title]", "quote": "", "status": "reported"}]
+  },
+  "background": {"value": "", "status": "reported", "evidence": []},
+  "research_problem": {"value": "", "status": "reported", "evidence": []},
+  "objectives_and_hypotheses": {"value": [], "status": "reported", "evidence": []},
+  "datasets_and_samples": {"value": [], "status": "reported", "evidence": []},
+  "materials_and_equipment": {"value": [], "status": "reported", "evidence": []},
+  "methodology": {"value": [], "status": "reported", "evidence": []},
+  "independent_variables": {"value": [], "status": "reported", "evidence": []},
+  "dependent_variables": {"value": [], "status": "reported", "evidence": []},
+  "key_parameters": {
+    "value": [
+      {"name": "", "value": "", "unit": "", "condition": "", "related_variable": "", "anchor": "", "quote": "", "status": "reported"}
+    ],
+    "status": "reported",
+    "evidence": []
+  },
+  "equations_and_methods": {
+    "value": [
+      {"num": "Eq. (1)", "expression": "", "symbols": [], "scope": "", "anchor": "", "status": "reported"}
+    ],
+    "status": "reported",
+    "evidence": []
+  },
+  "main_quantitative_results": {
+    "value": [
+      {"metric": "", "value": "", "unit": "", "condition": "", "anchor": "", "status": "reported"}
+    ],
+    "status": "reported",
+    "evidence": []
+  },
+  "key_findings": {
+    "value": [{"finding": "", "support": ["anchor…"], "status": "reported"}],
+    "status": "reported",
+    "evidence": []
+  },
+  "author_conclusions": {
+    "value": {"author_stated": [], "interpretations": []},
+    "status": "reported",
+    "evidence": []
+  },
+  "premises_and_conditions": {
+    "value": [{"premise": "", "anchor": "", "status": "reported"}],
+    "status": "reported",
+    "evidence": []
+  },
+  "limitations": {
+    "value": [{"limitation": "", "who_stated": "authors|inferred", "anchor": "", "status": "reported"}],
+    "status": "reported",
+    "evidence": []
+  },
+  "future_directions": {
+    "value": [{"direction": "", "who_stated": "authors|inferred", "anchor": "", "status": "reported"}],
+    "status": "reported",
+    "evidence": []
+  }
+}
